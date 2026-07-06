@@ -1,0 +1,14 @@
+{
+  "name": "the-starters",
+  "owner": {
+    "name": "The Starters"
+  },
+  "description": "Claude Code plugins for The Starters team — Webflow/Xano workflow skills usable from any project.",
+  "plugins": [
+    {
+      "name": "webflow-tools",
+      "source": "./plugins/webflow-tools",
+      "description": "Webflow workflow skills for The Starters — attribute-migration debugging (red/green/amber debug-CSS embed + verification flow)."
+    }
+  ]
+}

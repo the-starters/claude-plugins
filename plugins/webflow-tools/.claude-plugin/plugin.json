@@ -1,0 +1,8 @@
+{
+  "name": "webflow-tools",
+  "description": "Webflow workflow skills for The Starters. Currently: webflow-attr-migration-debug — visual debug flow for custom-attribute migrations (scoped red/green/amber outline CSS embed + browser verification, with a self-serve generator artifact).",
+  "version": "0.1.0",
+  "author": {
+    "name": "The Starters"
+  }
+}
